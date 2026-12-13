@@ -1,0 +1,18 @@
+export function getAppBarTitle(pathname: string): string {
+  if (pathname.startsWith('/schools')) return 'Schools'
+  if (pathname.startsWith('/staff')) return 'Staff'
+  if (pathname.startsWith('/academic-years')) return 'Academic years'
+  if (pathname.startsWith('/classes')) return 'Classes'
+  if (pathname.startsWith('/timetable')) return 'Timetable'
+  if (pathname.startsWith('/admission')) return 'Admission'
+  if (pathname.startsWith('/students')) return 'Students'
+  if (pathname.startsWith('/attendance') || pathname.startsWith('/my/attendance')) return 'Attendance'
+  if (pathname.startsWith('/homework') || pathname.startsWith('/my/homework')) return 'Homework'
+  if (pathname.startsWith('/materials')) return 'Materials'
+  if (pathname.startsWith('/marks')) return 'Marks'
+  if (pathname.startsWith('/fees') || pathname.startsWith('/my/fees')) return 'Fees'
+  if (pathname.startsWith('/notices') || pathname.startsWith('/my/notices')) return 'Notices'
+  if (pathname.startsWith('/messages') || pathname.startsWith('/my/messages')) return 'Messages'
+  if (pathname.startsWith('/my/')) return 'My school'
+  return 'Home'
+}
